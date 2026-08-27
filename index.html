@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO: descriptive title and meta description -->
+    <title>Interest Rate Calculator | Simple Interest Made Easy</title>
+    <meta
+      name="description"
+      content="A free online interest rate calculator. Enter your deposit amount, annual interest rate, and number of years to instantly work out the simple interest you will earn."
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- JavaScript, deferred so the DOM exists before the script runs -->
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <main class="calculator">
+      <h1>Simple Interest Calculator</h1>
+
+      <p class="intro">
+        Work out how much interest your deposit will earn over time.
+      </p>
+
+      <div class="field">
+        <label for="principal">Amount</label>
+        <input type="number" id="principal" min="0" step="any" />
+      </div>
+
+      <div class="field">
+        <label for="rate">Rate (%)</label>
+        <input type="number" id="rate" min="0" step="any" />
+      </div>
+
+      <div class="field">
+        <label for="years">No. of Years</label>
+        <input type="number" id="years" min="0" step="any" />
+      </div>
+
+      <button type="button" onclick="compute()">Compute</button>
+
+      <p class="result-label">Interest:</p>
+      <p id="result"></p>
+    </main>
+  </body>
+</html>
