@@ -15,7 +15,7 @@ tested, and packaged across three parts.
 - Referenced `script.js` with `defer` so the DOM exists before the script runs.
 - Added labels tied to their inputs for accessibility.
 
-**`script.js`**
+**`src/script.js`**
 
 - The original `compute()` read only the principal and never produced a result.
 - All three inputs are now read, and every value is passed through `Number()`
@@ -26,7 +26,7 @@ tested, and packaged across three parts.
 ## Part B — Make it testable
 
 The business logic lives in a standalone `calculate(principal, rate, years)`
-function so it can be tested without a browser. `script.js` exports it under
+function so it can be tested without a browser. `src/script.js` exports it under
 Node while staying a plain script in the browser.
 
 ```bash
@@ -41,7 +41,8 @@ Two specs cover the calculation and the string-to-number conversion.
 npx webpack
 ```
 
-Bundles and minifies `script.js` into `dist/main.js` in production mode.
+Bundles and minifies `src/script.js` into `dist/main.js` in production mode, and
+emits `index.html` and `favicon.ico` alongside it so `dist/` is distributable.
 
 SEO improvements in `index.html`:
 

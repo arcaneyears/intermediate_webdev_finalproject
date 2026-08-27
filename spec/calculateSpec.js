@@ -1,4 +1,4 @@
-const { calculate } = require("../script.js");
+const { calculate } = require("../src/script.js");
 
 describe("Interest Rate Calculator", function () {
   it("should calculate the simple interest correctly", function () {
